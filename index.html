@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>영화 추천 사이트</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎬 영화 추천 사이트</h1>
+    <p>당신에게 맞는 영화를 추천합니다</p>
+</header>
+
+<nav>
+    <a href="index.html">홈</a>
+    <a href="#">영화 목록</a>
+    <a href="#">인기 영화</a>
+    <a href="signup.html">회원가입</a>
+    <a href="login.html">로그인</a>
+</nav>
+
+<div class="search">
+    <input type="text" id="searchInput" placeholder="영화 검색">
+    <button onclick="searchMovie()">검색</button>
+</div>
+
+<div class="container">
+
+    <div class="main">
+
+        <h2>사이트 소개</h2>
+
+        <p>
+            이 사이트는 다양한 장르의 영화를 추천해주는 웹사이트입니다.
+        </p>
+
+        <p id="time"></p>
+
+        <h2>🎥 추천 영화</h2>
+
+        <div class="movie" onclick="movieInfo('인터스텔라')">
+            <h3>인터스텔라</h3>
+            <p>우주를 배경으로 한 감동적인 SF 영화</p>
+        </div>
+
+        <div class="movie" onclick="movieInfo('어벤져스')">
+            <h3>어벤져스</h3>
+            <p>히어로들이 모여 세상을 구하는 액션 영화</p>
+        </div>
+
+        <div class="movie" onclick="movieInfo('기생충')">
+            <h3>기생충</h3>
+            <p>사회적 메시지를 담은 명작 영화</p>
+        </div>
+
+    </div>
+
+    <div class="sidebar">
+
+        <h3>📢 광고</h3>
+        <p>넷플릭스 할인 이벤트!</p>
+
+        <h3>⭐ 인기 장르</h3>
+        <p>액션</p>
+        <p>로맨스</p>
+        <p>공포</p>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 영화 추천 사이트</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
